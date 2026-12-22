@@ -11,9 +11,9 @@
   "devDependencies": {
     "handlebars": "^4.7.10",
     "html-minifier-terser": "^7.2.0",
-    "sass": "^2.1.0",
-    "typebox": "^1.4.9",
-    "vite": "^8.4.2",
+    "sass": "^2.2.0",
+    "typebox": "^1.4.10",
+    "vite": "^8.4.4",
     "yaml": "^2.9.1"
   },
   "dependencies": {
